@@ -2,7 +2,7 @@
 
 INKChat은 인크서버가 만든 Minecraft Java Edition용 한글채팅 모드입니다. INKMod에서 INKChat을 선택해 설치하거나, 사용 중인 모드팩에 맞는 JAR 하나를 직접 추가할 수 있습니다.
 
-[Windows용 INKMod (.exe)](https://github.com/tn9945/INKMod/releases/latest/download/INKMod_Installer.exe) · [macOS용 INKMod (.zip)](https://github.com/tn9945/INKMod/releases/latest/download/INKMod_Installer_macOS.zip) · [INKChat 수동 설치용 ZIP](https://github.com/tn9945/INKChat/releases/latest/download/INKChat_Mods.zip) · [INKFont](https://github.com/tn9945/INKMod/releases/latest/download/INKFont.zip)
+[Windows용 INKMod (.exe)](https://github.com/tn9945/INKMod/releases/latest/download/INKMod_Installer.exe) · [macOS용 INKMod (.zip)](https://github.com/tn9945/INKMod/releases/latest/download/INKMod_Installer_macOS.zip) · [INKChat 수동 설치용 ZIP](https://github.com/tn9945/INKChat/releases/latest/download/INKChat_Mods.zip)
 
 위 주소에서 항상 최신 정식 배포 파일을 받을 수 있습니다.
 
@@ -17,7 +17,7 @@ INKChat은 인크서버가 만든 Minecraft Java Edition용 한글채팅 모드�
 1. 공식 Minecraft Launcher로 설치할 버전의 Java Edition을 한 번 실행한 뒤 게임과 런처를 완전히 종료하세요. M1 MacBook Air를 포함한 Apple Silicon Mac과 Intel Mac은 같은 설치기를 사용합니다. 설치기 자체의 최소 요구 사항은 macOS 12입니다.
 2. macOS용 ZIP을 더블 클릭해 압축을 풀고 **INKMod.app**을 여세요. 공식 배포본을 받았는데 개발자 확인 메시지로 열리지 않으면 다운로드 확인 안내를 참고하세요. [다운로드 파일 확인](https://github.com/tn9945/INKMod/blob/main/docs/code-signing.md)
 3. **Minecraft Launcher → 게임 버전 → fabric**을 선택하세요. Forge를 사용한다면 해당 게임 버전의 Forge 클라이언트를 먼저 설치하고 **forge**를 선택하세요. [Fabric macOS 안내](https://docs.fabricmc.net/players/installing-fabric/macos) · [Minecraft Forge](https://files.minecraftforge.net/)
-4. **INKChat 한글채팅과 INKFont**를 체크하고 **선택 항목 설치**를 누르세요. 공식 런처의 **설치 설정**에서 `INKMod 26.3 · fabric`처럼 표시된 프로필로 실행하세요. 프로필이 보이지 않으면 설치 설정에서 모드가 적용된 프로필 표시를 켜세요.
+4. **INKChat 한글채팅**을 체크하고, 전용 글꼴도 원하면 **INKFont 전용 폰트**를 따로 체크한 뒤 **선택 항목 설치**를 누르세요. 공식 런처의 **설치 설정**에서 `INKMod 26.3 · fabric`처럼 표시된 프로필로 실행하세요. 프로필이 보이지 않으면 설치 설정에서 모드가 적용된 프로필 표시를 켜세요.
 5. 공식 런처의 INKMod 프로필은 전용 게임 폴더를 사용합니다. 기존 월드는 원래 프로필에서 열 수 있습니다. 인크서버에는 **멀티플레이 → 서버 추가**에서 `inksv.kr`을 입력하세요.
 
 Mac 공식 런처 기본 폴더는 `~/Library/Application Support/minecraft`입니다. Finder에서 **⌘⇧G**를 누르면 경로를 입력할 수 있습니다. Prism이나 CurseForge 사용자는 해당 런처에서 인스턴스를 한 번 실행한 뒤 게임과 런처를 닫고, INKMod에서 런처와 인스턴스 폴더를 선택하세요.
@@ -28,7 +28,7 @@ Mac 공식 런처 기본 폴더는 `~/Library/Application Support/minecraft`입�
 
 ## 모드팩에 직접 추가
 
-INKChat 수동 설치용 ZIP을 푼 뒤 자기 게임 버전 폴더에서 **Fabric 또는 Forge JAR 하나**를 골라 해당 프로필의 `mods` 폴더에 넣으세요. 인크서버 전용 글꼴 INKFont를 함께 사용하려면 `INKFont.zip`을 압축 상태로 같은 프로필의 `resourcepacks`에 넣고 게임의 **설정 → 리소스 팩**에서 활성화하세요.
+INKChat 수동 설치용 ZIP을 푼 뒤 자기 게임 버전 폴더에서 **Fabric 또는 Forge JAR 하나**를 골라 해당 프로필의 `mods` 폴더에 넣으세요. 인크서버 전용 글꼴은 INKMod 간편설치기에서 **INKFont 전용 폰트**를 선택해 적용하세요.
 
 ## 게임 버전과 모드 로더
 
